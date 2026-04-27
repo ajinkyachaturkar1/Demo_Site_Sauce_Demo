@@ -1,0 +1,17 @@
+{
+  "name": "Using fixtures to represent data",
+  "email": "hello@cypress.io",
+  "body": "Fixtures are a great way to mock data for responses to routes",
+
+  "username" : "rahulshettyacademy",
+  "password": "Learning@830$3mK2",
+  "productName": "Nokia Edge",
+
+  "username2" : "standard_user",
+  "password2" : "secret_sauce",
+  "productName2" : "Sauce Labs Bolt T-Shirt",
+
+  "firstname":"Ajinkya",
+  "lastname":"Ch",
+  "postalcode":"420"
+}
